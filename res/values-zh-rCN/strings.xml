@@ -4,7 +4,7 @@
     <string name="label_photo">照片</string>
     <string name="welcome_message">欢迎来到Axion。单击此处以设置快速浏览。</string>
     <string name="label_tile">瓦</string>
-    <string name="app_name">Axion小部件</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="allow_notification_access">允许通知访问</string>
     <string name="toast_calendar_permission_required">需要日历权限</string>
     <string name="needed_for_calendar_events">日历事件需要的权限</string>

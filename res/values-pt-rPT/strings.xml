@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Widgets de axion</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="label_photo">Foto</string>
     <string name="label_tile">Telha</string>
     <string name="welcome_message">Bem -vindo ao Axion. Clique aqui para configurar o Quicklook.</string>

@@ -7,7 +7,7 @@
         <item quantity="other">%d фотографій вже існують та були пропущені.</item>
     </plurals>
     <!-- Manifest -->
-    <string name="app_name">Віджети Axion</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="label_photo">Фото</string>
     <string name="label_tile">Плитка</string>
     <string name="label_media_notification_listener">Слухач медіасповіщень</string>

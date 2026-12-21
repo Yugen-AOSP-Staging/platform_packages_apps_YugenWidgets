@@ -5,7 +5,7 @@
         <item quantity="other">%d fotos já existem e foram omitidas.</item>
     </plurals>
     <!-- Manifest -->
-    <string name="app_name">Widgets Axion</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="label_photo">Foto</string>
     <string name="label_tile">Bloco</string>
     <string name="label_media_notification_listener">Mídia ouvinte de notificação</string>

@@ -16,11 +16,20 @@ package com.android.axion.widgets.utils
 
 import android.content.Context
 import android.graphics.drawable.Drawable
-import com.android.internal.util.android.OmniJawsClient
+import com.android.axion.quicklook.client.R as QuickLookR
 
 object WeatherUtils {
 
-    fun getWeatherIcon(context: Context, conditionCode: Int): Drawable? {
-        return OmniJawsClient.get().getWeatherConditionImage(context, conditionCode)
+    fun getWeatherIcon(
+        context: Context,
+        @Suppress("UNUSED_PARAMETER") conditionCode: Int,
+    ): Drawable? {
+        // Yugen does not include OmniJawsClient in frameworks/base, so fall back to the
+        // bundled QuickLook weather icon.
+        return try {
+            context.getDrawable(QuickLookR.drawable.ic_weather_default)
+        } catch (_: Exception) {
+            null
+        }
     }
 }

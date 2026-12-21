@@ -4,7 +4,7 @@
         <item quantity="other">已有 %d 张照片，已跳过</item>
     </plurals>
     <!-- Manifest -->
-    <string name="app_name">Axion 部件</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="label_photo">照片</string>
     <string name="label_tile">平铺显示</string>
     <string name="label_media_notification_listener">媒体通知服务</string>

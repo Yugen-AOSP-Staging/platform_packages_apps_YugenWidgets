@@ -4,7 +4,7 @@
     <string name="label_tile">自定義圖块</string>
     <string name="label_photo">照片</string>
     <string name="label_media_notification_listener">媒體通知</string>
-    <string name="app_name">Axion小部件</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="toast_calendar_permission_required">需要日曆權限</string>
     <string name="allow_notification_access">允許通知訪問</string>
     <string name="allow_calendar_access">允許日曆訪問</string>

@@ -4,7 +4,7 @@
         <item quantity="other">%d장의 사진이 이미 존재하여 생략되었습니다.</item>
     </plurals>
     <!-- Manifest -->
-    <string name="app_name">Axion 위젯</string>
+    <string name="app_name">Yugen Widgets</string>
     <string name="label_photo">사진</string>
     <string name="label_tile">타일</string>
     <string name="label_media_notification_listener">Media Notification Listener</string>
