@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:paddingHorizontal="@dimen/pill_widget_padding_horizontal"
     android:paddingVertical="@dimen/pill_widget_padding_vertical">
-    <View
+    <FrameLayout
         android:id="@+id/tile_bg"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -12,7 +12,7 @@
         android:layout_gravity="start|center_vertical"
         android:clickable="false"
         android:focusable="false" />
-    <View
+    <FrameLayout
         android:id="@+id/overlay_active_tile_view"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

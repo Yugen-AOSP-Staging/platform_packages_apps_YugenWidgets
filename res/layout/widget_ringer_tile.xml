@@ -6,7 +6,7 @@
     android:paddingHorizontal="@dimen/pill_widget_padding_horizontal"
     android:paddingVertical="@dimen/pill_widget_padding_vertical">
 
-    <View
+    <FrameLayout
         android:id="@+id/ringer_slider_bg"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -29,7 +29,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1">
 
-            <View
+            <FrameLayout
                 android:id="@+id/ringer_dot_normal"
                 android:layout_width="6dp"
                 android:layout_height="6dp"
@@ -45,7 +45,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1">
 
-            <View
+            <FrameLayout
                 android:id="@+id/ringer_dot_vibrate"
                 android:layout_width="6dp"
                 android:layout_height="6dp"
@@ -61,7 +61,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1">
 
-            <View
+            <FrameLayout
                 android:id="@+id/ringer_dot_silent"
                 android:layout_width="6dp"
                 android:layout_height="6dp"
@@ -80,7 +80,7 @@
         android:padding="8dp"
         android:visibility="gone">
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_thumb_bg_normal"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -108,7 +108,7 @@
         android:padding="8dp"
         android:visibility="gone">
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_thumb_bg_vibrate"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -136,7 +136,7 @@
         android:padding="8dp"
         android:visibility="gone">
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_thumb_bg_silent"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -163,7 +163,7 @@
         android:layout_gravity="center"
         android:orientation="horizontal">
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_click_normal_three"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -172,7 +172,7 @@
             android:clickable="true"
             android:focusable="false" />
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_click_vibrate"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -181,7 +181,7 @@
             android:clickable="true"
             android:focusable="false" />
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_click_silent_three"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -199,7 +199,7 @@
         android:orientation="horizontal"
         android:visibility="gone">
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_click_normal_two"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -208,7 +208,7 @@
             android:clickable="true"
             android:focusable="false" />
 
-        <View
+        <FrameLayout
             android:id="@+id/ringer_click_silent_two"
             android:layout_width="0dp"
             android:layout_height="match_parent"

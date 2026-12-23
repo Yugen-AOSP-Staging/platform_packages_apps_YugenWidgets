@@ -3,7 +3,7 @@
     android:id="@+id/tile_view_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <View
+    <FrameLayout
         android:id="@+id/tile_bg"
         android:layout_width="@dimen/pill_widget_height"
         android:layout_height="@dimen/pill_widget_height"

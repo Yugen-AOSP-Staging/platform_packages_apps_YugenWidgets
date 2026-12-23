@@ -37,7 +37,7 @@
         android:textColor="@color/battery_device_primary_color"
         android:textSize="12sp" />
 
-    <View
+    <FrameLayout
         android:id="@+id/date_divider"
         android:layout_width="32dp"
         android:layout_height="1dp"

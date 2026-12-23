@@ -10,7 +10,7 @@
         android:layout_height="match_parent"
         android:src="@drawable/photo_image_rec_2_1"
         android:scaleType="centerCrop"/>
-    <View
+    <FrameLayout
         android:id="@+id/view_shadow"
         android:background="@drawable/photo_retangle_bg"
         android:layout_width="match_parent"
